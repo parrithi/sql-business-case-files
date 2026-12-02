@@ -1,0 +1,8 @@
+-- Preserve users with no activity.
+WITH user_stats AS (
+    SELECT u.user_id, COUNT(e.event_id) AS event_count,
+           COUNT(e.event_id) FILTER (WHERE e.event_type = 'purchase') AS purchase_count
+    FROM users u LEFT JOIN events e ON u.user_id = e.user_id
+    GROUP BY u.user_id
+)
+SELECT * FROM user_stats ORDER BY user_id;
