@@ -24,6 +24,8 @@ If you are not technical, read only the first section of each case, called the p
 |------|------------------|--------|--------|
 | [01](cases/case-01-why-activity-is-not-engagement) | Activity is high but purchases are flat. What does a real visit look like? | Product analytics | Complete |
 
+| [02](cases/case-02-product-usage-funnel-analysis) | Are our users really converting, or are funnel metrics misleading us? | Product analytics | Complete |
+
 New cases are added only as I complete them, so the index grows from real work.
 
 ## Repository map
@@ -32,10 +34,14 @@ New cases are added only as I complete them, so the index grows from real work.
 sql-business-case-files/
 ├── README.md
 └── cases/
-    └── case-01-why-activity-is-not-engagement/
-        ├── README.md            the full story
-        ├── queries/             numbered SQL, run in order
-        └── data/                small sample dataset
+    ├── case-01-why-activity-is-not-engagement/
+    │   ├── README.md
+    │   ├── queries/
+    │   └── data/
+    └── case-02-product-usage-funnel-analysis/
+        ├── README.md
+        ├── queries/
+        └── data/
 ```
 
 ## About me
