@@ -1,0 +1,11 @@
+region,product_name,total_revenue,region_rank
+East,Camera,300,1
+East,Speaker,300,1
+North,Laptop,1500,1
+North,Monitor,800,2
+North,Tablet,800,2
+North,Mouse,200,3
+South,Phone,1200,1
+South,Laptop,700,2
+South,Monitor,400,3
+South,Tablet,400,3
