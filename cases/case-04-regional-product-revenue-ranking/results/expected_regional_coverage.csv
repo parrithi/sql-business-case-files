@@ -1,0 +1,4 @@
+region,products,selected_products,regional_revenue,selected_revenue,revenue_share_pct
+East,2,2,600,600,100.00
+North,5,4,3400,3300,97.06
+South,5,4,2800,2700,96.43
